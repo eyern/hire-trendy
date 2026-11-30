@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Booking & Inquiry | Hire Trendy Bikes.</title>
+    <meta name="description" content="Hire a bike in Thika for an hour or a day.">
+    <meta name="theme-color" content="#0E6E7E">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hire Trendy Bikes - Thika">
+    <meta property="og:description" content="Hire a bike in Thika for an hour or a day.">
+    <meta property="og:site_name" content="Hire Trendy Bikes">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/poppins-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/form-config.js"></script>
+    <script defer src="js/site-data.js"></script>
+    <script defer src="js/main.js"></script>
+</head>
+
+<body class="coast"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner "><a class="brand" href="index.html"><a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Brand Name">
+                </a><span class="brand-text"><strong>Hire Trendy Bikes</strong><span>Let's Ride For
+                        Fun.</span></span><span class="sr-only">Home</span></a><button class="menu-toggle"
+                aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><svg viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg></button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation"><span class="nav-mobile-brand">Hire Trendy Bikes</span><button class="menu-close" aria-label="Close navigation">×</button>
+                <ul class="nav-list">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="bikes.html">Bikes</a></li>
+                    <li><a href="packages.html">Tours & Routes</a></li>
+                    <li><a href="gallery.html">Our Gallery</a></li>
+                    <li><a class="nav-book" href="booking.html">Book Ride</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="subhero">
+            <div class="wrap">
+                <div>
+                    <div class="breadcrumb"><a href="index.html">Home</a> / Book Now</div><span class="eyebrow">Get
+                        started with booking</span>
+                    <h1>Let’s get you<br>on the bike.</h1>
+                </div><img class="" src="images/abt-2.jpg"
+                    srcset="images/abt-2.jpg 480w, images/abt-2.jpg 640w, images/abt-2.jpg 960w, images/abt-2.jpg 1100w"
+                    sizes="(max-width:767px) calc(100vw - 32px), (max-width:1023px) 50vw, 40vw"
+                    alt="Palm trees and sandy shoreline beneath a clear sky" width="1100" height="1467"
+                    fetchpriority="high" decoding="async">
+            </div>
+        </section>
+        <section class="section">
+            <div class="wrap form-layout">
+                <div class="form-card"><span class="eyebrow">Ride booking & inquiry</span>
+                    <h2 style="font-size:2rem;margin-bottom:1.3rem">Your ride begins here.</h2>
+                    <form class="inquiry-form" data-kind="booking" novalidate>
+                        <p class="small muted" style="margin-bottom:1.5rem">Fields marked * are required. Current mode:
+                            inquiry draft.</p>
+                        <p class="error-summary" role="alert"></p>
+                        <div class="form-grid">
+                            <div class="field "><label for="f-name">Full name *</label><input id="f-name" name="name"
+                                    type="text" value="" required autocomplete="name" maxlength="100"
+                                    aria-describedby="f-name-error"><span class="field-error" id="f-name-error"></span>
+                            </div>
+                            <div class="field "><label for="f-email">Email *</label><input id="f-email" name="email"
+                                    type="email" value="" required autocomplete="email" maxlength="160"
+                                    aria-describedby="f-email-error"><span class="field-error"
+                                    id="f-email-error"></span></div>
+                            <div class="field "><label for="f-mobile">Phone number</label><input id="f-mobile"
+                                    name="mobile" type="tel" value="" required autocomplete="tel" maxlength="30"
+                                    aria-describedby="f-mobile-error"><span class="field-error"
+                                    id="f-mobile-error"></span></div>
+                            <div class="field"><label for="f-item">Offering or package *</label><select name="item"
+                                    id="f-item" required aria-describedby="f-item-error">
+                                    <option value="">Select a package</option>
+                                    <optgroup label="Packages">
+                                        <option value="barkada-weekend" data-overnight="true">14 Falls
+                                        </option>
+                                        <option value="family-fun" data-overnight="true">Coffee Farm
+                                        </option>
+                                        <option value="sunset-escape" data-overnight="true">Tea Plantation</option>
+                                    </optgroup>
+                                </select><span id="f-item-error" class="field-error"></span></div>
+                            <div class="field "><label for="f-checkin">Check-in / Pickup Date *</label><input
+                                    id="f-checkin" name="checkin" type="date" value="" required
+                                    aria-describedby="f-checkin-error"><span class="field-error"
+                                    id="f-checkin-error"></span></div>
+                            <div class="field "><label for="f-checkout" id="checkout-label">Check-out / End ride date
+                                    *</label><input id="f-checkout" name="checkout" type="date" value="" required
+                                    aria-describedby="f-checkout-error"><span class="field-error"
+                                    id="f-checkout-error"></span></div>
+                            <div class="field "><label for="f-adults">Adults *</label><input id="f-adults" name="adults"
+                                    type="number" value="2" required min="1" max="30" step="1"
+                                    aria-describedby="f-adults-error"><span class="field-error"
+                                    id="f-adults-error"></span></div>
+                            <div class="field "><label for="f-children">Children *</label><input id="f-children"
+                                    name="children" type="number" value="0" required min="0" max="20" step="1"
+                                    aria-describedby="f-children-error"><span class="field-error"
+                                    id="f-children-error"></span></div>
+                            <div class="field full"><label for="f-message">Special requests (optional)</label><textarea
+                                    id="f-message" name="message" maxlength="2000"
+                                    aria-describedby="f-message-error"></textarea><span class="field-error"
+                                    id="f-message-error"></span><span class="hint">Share any additional notes..</span>
+                            </div>
+                            <div class="full"><label class="check-row"><input type="checkbox" name="consent"
+                                        id="f-consent" required aria-describedby="f-consent-error"><span>I agree that my
+                                        details will be used only to respond to this inquiry. *</span></label><span
+                                    class="field-error" id="f-consent-error"></span></div>
+                        </div><label class="honeypot" aria-hidden="true">Leave this field empty<input name="website"
+                                tabindex="-1" autocomplete="off"></label>
+                        <div class="actions"><button class="button" type="submit">Prepare inquiry</button></div>
+                        <div class="form-status" hidden role="status" aria-live="polite">
+                            <h3>Your inquiry draft is ready.</h3>
+                            <p class="status-copy"></p>
+                            <pre></pre>
+                            <div class="actions draft-actions"><button class="button secondary copy-draft"
+                                    type="button">Copy draft</button><button class="button secondary download-draft"
+                                    type="button">Download draft</button></div>
+                        </div><noscript>
+                            <div class="notice">Enable JavaScript to validate and prepare this draft. You can still
+                                browse the property information and contact details.</div>
+                        </noscript>
+                    </form>
+                </div>
+                <aside class="form-aside"><span class="eyebrow">How to book</span>
+                    <h2>Three steps, then you ride.</h2>
+                    <ol class="steps">
+                        <li><strong>Pick your starting point.</strong>
+                            <p>Choose a package and enter your preferred dates.</p>
+                        </li>
+                        <li><strong>Tell us who’s coming.</strong>
+                            <p>Enter your group size and any useful preferences.</p>
+                        </li>
+                        <li><strong>Review your inquiry.</strong>
+                            <p>Prepare and copy or download the draft, then send us a copy on whatsapp.</p>
+                        </li>
+                    </ol>
+                    <div class="notice">The person booking must be 18 or over; under-18s ride with a parent or guardian
+                        on the same booking.</div>
+                    <p class="small muted">No account is needed. This website stores no personal information. </p><a
+                        class="text-link" href="packages.html">Compare packages first</a>
+                </aside>
+            </div>
+        </section>
+        <section class="section panel-section" id="faq">
+            <div class="wrap">
+                <div class="faq"><span class="eyebrow">Everything you need to know before your ride.</span>
+                    <h2>Frequently Asked Questions</h2>
+                    <details>
+                        <summary>What ID do you accept?</summary>
+                        <p>Kenyan national ID, passport, or driving licence. Visitors can use a passport.</p>
+                    </details>
+                    <details>
+                        <summary>How much does it cost?</summary>
+                        <p>A bike is KSh 80 an hour, KSh 400 for 4 hours or KSh 1,000 for a full day.</p>
+                    </details>
+                    <details>
+                        <summary>How do I book a bike?</summary>
+                        <p>Book online at hiretrendybikes.co.ke, or message us on WhatsApp (+254 721 461 148).</p>
+                    </details>
+                    <details>
+                        <summary>Can we visit for the day?</summary>
+                        <p>Yes. The Beach Day Pass covers stated access and shared seating. Private cottages are a
+                            separate option.</p>
+                    </details>
+                    <details>
+                        <summary>Do you allow big groups?</summary>
+                        <p>The Barkada Villa concept fits 10–15 guests. Ask about bedding, meal counts, and the schedule
+                            before choosing it.</p>
+                    </details>
+                    <details>
+                        <summary>Can I book for a group?</summary>
+                        <p>Yes. We offer group rates for two riders, up to 5 riders and up to 10 riders, which are great
+                            for friends, families, teams and events.</p>
+                    </details>
+                    <details>
+                        <summary>Do you run guided rides or tours?</summary>
+                        <p>Yes. We run guided rides around Thika, including adventures & tours. Get in touch to plan one
+                            for you or your group</p>
+                    </details>
+                    <details>
+                        <summary>I can't ride a bike yet. Can you help?</summary>
+                        <p>Absolutely. We've helped first-time riders get rolling and have trained more than 200 women
+                            to ride. Contact us to arrange a session.</p>
+                    </details>
+                    <details>
+                        <summary>Do you provide helmets?</summary>
+                        <p>Yes. Helmets are available at an extra cost, so just ask when you collect your bike. We
+                            strongly encourage every rider to wear one.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Floating Hire Bike Button -->
+    <a href="tel:+254721461148" class="hire-bike-btn" aria-label="Hire a Bike">
+        <!-- Inline SVG Bicycle Icon (No external libraries needed) -->
+        <svg class="bike-icon" viewBox="0 0 24 24" xmlns="http://w3.org">
+            <path
+                d="M15.5 5.5c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM5 12c-2.8 0-5 2.2-5 5s2.2 5 5 5 5-2.2 5-5-2.2-5-5-5zm0 8.5c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5zm5.8-10l2.4-2.4.8.8c1.3 1.3 3 2.1 5.1 2.1V9c-1.5 0-2.7-.6-3.6-1.5l-1.9-1.9c-.5-.4-1-.6-1.6-.6s-1.1.2-1.4.6L7.8 8.4c-.4.4-.6.9-.6 1.4 0 .6.2 1.1.6 1.4L11 14v5h2v-6.2l-2.2-2.3zM19 12c-2.8 0-5 2.2-5 5s2.2 5 5 5 5-2.2 5-5-2.2-5-5-5zm0 8.5c-1.9 0-3.5-1.6-3.5-3.5s1.6-3.5 3.5-3.5 3.5 1.6 3.5 3.5-1.6 3.5-3.5 3.5z" />
+        </svg>
+        <span>Hire Bike</span>
+    </a>
+
+    <footer class="site-footer footer-redesign tide-footer">
+        <div class="footer-shell">
+            <div class="tide-invitation">
+                <div>
+                    <p class="footer-label">Own Yours Today.</p>
+                    <h2>Would like to own a bike?</h2>
+                </div><a class="tide-cta" href="https://trendybikesconnect.co.ke/">Shop Now<span
+                        aria-hidden="true">↗</span></a>
+            </div>
+            <div class="tide-dock"><a href="/" class="logo">
+                <img src="images/logo.png" alt="Brand Name">
+            </a>
+                <nav class="footer-nav" aria-label="Footer navigation"><a href="bikes.html">Available Bikes</a><a
+                        href="packages.html">Group escapes</a><a href="gallery.html">In pictures</a><a href="contact.html">Let’s talk</a></nav>
+            </div>
+            <div class="footer-end footer-fine">
+                <p>©2026 Hire Trendy Bikes</p><a href="tel:+254722424220">Developed by : <strong>Eyern</strong></a>
+                <p>.</p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
